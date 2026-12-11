@@ -1,40 +1,16 @@
 # Laravel Lang Translator
 
-<picture>
-    <source media="(prefers-color-scheme: dark)" srcset="https://banners.beyondco.de/Translator.png?pattern=topography&style=style_2&fontSize=100px&md=1&showWatermark=1&icon=https%3A%2F%2Flaravel.com%2Fimg%2Flogomark.min.svg&theme=dark&packageManager=composer+require&packageName=laravel-lang%2Ftranslator&description=by+Laravel+Lang&images=https%3A%2F%2Flaravel.com%2Fimg%2Flogomark.min.svg">
-    <img src="https://banners.beyondco.de/Translator.png?pattern=topography&style=style_2&fontSize=100px&md=1&showWatermark=1&icon=https%3A%2F%2Flaravel.com%2Fimg%2Flogomark.min.svg&theme=light&packageManager=composer+require&packageName=laravel-lang%2Ftranslator&description=by+Laravel+Lang&images=https%3A%2F%2Flaravel.com%2Fimg%2Flogomark.min.svg" alt="Translator">
-</picture>
+Translate text with the [Laravel AI SDK](https://laravel.com/docs/ai-sdk#configuration).
 
-[![Stable Version][badge_stable]][link_packagist]
-[![Total Downloads][badge_downloads]][link_packagist]
-[![Github Workflow Status][badge_build]][link_build]
-[![License][badge_license]](https://laravel-lang.com/license.html)
+```bash
+composer require laravel-lang/translator
+```
 
-## Documentation
+```php
+use LaravelLang\Translator\Translator;
 
-See the [documentation](https://laravel-lang.com/packages-translator.html) for detailed installation.
+$text = app(Translator::class)->translate('Good morning', 'Italian');
+```
 
-## Contributing
-
-Please see [CONTRIBUTING](https://laravel-lang.com/contributions.html) for details.
-
-## Support Us
-
-❤️ Laravel Lang? Please consider supporting our collective on [Boosty](https://boosty.to/laravel-lang).
-
-## License
-
-This package is licensed under the [MIT License](https://laravel-lang.com/license.html).
-
-
-[badge_build]:          https://img.shields.io/github/actions/workflow/status/laravel-lang/translator/tests.yml?branch=main&style=flat-square
-
-[badge_downloads]:      https://img.shields.io/packagist/dt/laravel-lang/translator.svg?style=flat-square
-
-[badge_license]:        https://img.shields.io/packagist/l/laravel-lang/translator.svg?style=flat-square
-
-[badge_stable]:         https://img.shields.io/github/v/release/laravel-lang/translator?label=stable&style=flat-square
-
-[link_build]:           https://github.com/laravel-lang/translator/actions
-
-[link_packagist]:       https://packagist.org/packages/laravel-lang/translator
+The target language can be a name, locale code, `Locale`, or `LocaleData`.
+See the [Translator documentation](https://laravel-lang.com/translator) for provider setup and automatic translations in Models.

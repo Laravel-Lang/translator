@@ -1,8 +1,14 @@
 {
     "name": "laravel-lang/translator",
-    "description": "Text translation using multiple API translators",
+    "description": "Translate text using the Laravel AI SDK",
     "license": "MIT",
     "type": "library",
+    "keywords": [
+        "laravel-lang",
+        "i18n",
+        "translation",
+        "ai"
+    ],
     "authors": [
         {
             "name": "Andrey Helldar",
@@ -10,74 +16,31 @@
             "homepage": "https://dragon-code.pro"
         },
         {
-            "name": "Laravel-Lang Team",
+            "name": "Laravel Lang Team",
             "homepage": "https://github.com/Laravel-Lang"
         }
     ],
+    "homepage": "https://laravel-lang.com",
     "support": {
-        "issues": "https://github.com/Laravel-Lang/translator/issues",
-        "source": "https://github.com/Laravel-Lang/translator"
+        "source": "https://github.com/Laravel-Lang/mona"
     },
-    "funding": [
-        {
-            "type": "boosty",
-            "url": "https://boosty.to/dragon-code"
-        },
-        {
-            "type": "yoomoney",
-            "url": "https://yoomoney.ru/to/410012608840929"
-        }
-    ],
     "require": {
-        "php": "^8.2",
-        "deeplcom/deepl-php": "^1.7",
-        "dragon-code/support": "^6.13",
-        "guzzlehttp/guzzle": "^7.8",
-        "illuminate/config": "^10.0 || ^11.0 || ^12.0",
-        "illuminate/http": "^10.0 || ^11.0 || ^12.0",
-        "illuminate/support": "^10.0 || ^11.0 || ^12.0",
-        "laravel-lang/config": "^1.7",
-        "laravel-lang/locale-list": "^1.4",
-        "stichoza/google-translate-php": "^5.1"
-    },
-    "require-dev": {
-        "mockery/mockery": "^1.6",
-        "orchestra/testbench": "^8.0 || ^9.0 || ^10.0",
-        "pestphp/pest": "^2.34 || ^3.0 || ^4.0",
-        "symfony/var-dumper": "^6.0 || ^7.0 || ^8.0"
+        "php": "^8.3",
+        "illuminate/contracts": "^12.0 || ^13.0",
+        "laravel-lang/exceptions": "self.version",
+        "laravel-lang/locale-list": "self.version",
+        "laravel-lang/locale-names": "self.version",
+        "laravel/ai": "^1.0"
     },
     "minimum-stability": "stable",
+    "prefer-stable": true,
     "autoload": {
         "psr-4": {
             "LaravelLang\\Translator\\": "src/"
         }
     },
-    "autoload-dev": {
-        "psr-4": {
-            "Tests\\": "tests/"
-        }
-    },
     "config": {
-        "allow-plugins": {
-            "composer/package-versions-deprecated": true,
-            "dragon-code/codestyler": true,
-            "ergebnis/composer-normalize": true,
-            "laravel/pint": true,
-            "pestphp/pest-plugin": true,
-            "php-http/discovery": true,
-            "symfony/thanks": true
-        },
         "preferred-install": "dist",
         "sort-packages": true
-    },
-    "extra": {
-        "laravel": {
-            "providers": [
-                "LaravelLang\\Translator\\ServiceProvider"
-            ]
-        }
-    },
-    "scripts": {
-        "test": "vendor/bin/pest"
     }
 }
