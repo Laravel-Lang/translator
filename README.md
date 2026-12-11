@@ -12,7 +12,7 @@
 
 ## Documentation
 
-[Add trnalator to your application.](https://laravel-lang.com/translator)
+[Add translator to your application.](https://laravel-lang.com/translator)
 
 ## Contributing
 
