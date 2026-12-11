@@ -1,0 +1,46 @@
+{
+    "name": "laravel-lang/translator",
+    "description": "Translate text using the Laravel AI SDK",
+    "license": "MIT",
+    "type": "library",
+    "keywords": [
+        "laravel-lang",
+        "i18n",
+        "translation",
+        "ai"
+    ],
+    "authors": [
+        {
+            "name": "Andrey Helldar",
+            "email": "helldar@dragon-code.pro",
+            "homepage": "https://dragon-code.pro"
+        },
+        {
+            "name": "Laravel Lang Team",
+            "homepage": "https://github.com/Laravel-Lang"
+        }
+    ],
+    "homepage": "https://laravel-lang.com",
+    "support": {
+        "source": "https://github.com/Laravel-Lang/mona"
+    },
+    "require": {
+        "php": "^8.3",
+        "illuminate/contracts": "^12.0 || ^13.0",
+        "laravel-lang/exceptions": "self.version",
+        "laravel-lang/locale-list": "self.version",
+        "laravel-lang/locale-names": "self.version",
+        "laravel/ai": "^1.0"
+    },
+    "minimum-stability": "stable",
+    "prefer-stable": true,
+    "autoload": {
+        "psr-4": {
+            "LaravelLang\\Translator\\": "src/"
+        }
+    },
+    "config": {
+        "preferred-install": "dist",
+        "sort-packages": true
+    }
+}
